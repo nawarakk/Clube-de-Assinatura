@@ -1,6 +1,5 @@
 #hero{
     margin-inline: auto;
-    margin-bottom: 6rem;
     justify-items: center;
     text-align: center;
     gap: 2rem;
@@ -24,16 +23,10 @@
     margin-inline: auto;
     width: 100%;
     height: 100%;
-    max-width: 90rem;
-    padding-bottom: 29.375rem;
+    max-width: 87rem;
+    padding-bottom: 26.3rem;
     background: url(../assets/image/book-background.png);
     animation: fadeIn 2s ease-in;
-
-   
-}
-
-.img-background.loaded {
-    opacity: 1;
 }
 
 @keyframes fadeIn {

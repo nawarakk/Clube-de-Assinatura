@@ -1,0 +1,118 @@
+#surprise{
+    display: grid;
+    margin-top: 6rem;
+    margin-inline: auto;
+    
+    & > div{
+        justify-items: center;
+        text-align: center;
+    }
+
+    & div.flex{
+        width: 100%;
+        max-width: 71rem;
+        justify-content: space-between;
+    }
+
+    & p{
+        width: 100%;
+        max-width: 71rem;
+        
+    }
+    & span{
+        font: var(--subtitle);
+        color: var(--text-body);
+        opacity: .5;
+
+        strong{
+            color: var(--text-body);
+        }
+    }
+
+    & img{
+        opacity: 0;
+        transform: scale(.5);
+    }
+
+    & span:nth-child(1){
+        transition: opacity 200ms;
+    }
+
+    & span:nth-child(2){
+       transition: opacity 200ms;
+       transition-delay: .5s;
+    }
+
+    & span:nth-child(3){
+        transition: opacity 200ms;
+        transition-delay: 1s;
+    }
+
+    & img[src*="spellbook"]{
+        transition: opacity 200ms ease-out, transform 200ms ease-out;
+    }   
+
+    & img[src*="ouija"]{
+        transition: opacity 200ms ease-out, transform 200ms ease-out;
+        transition-delay: .5s;
+    }
+    & img[src*="crystal"]{
+        transition: opacity 200ms ease-out, transform 200ms ease-out;
+        transition-delay: 1s;
+    }
+
+    & :hover{
+        & span:nth-child(1){
+            opacity: 1;
+            
+            & strong{
+                color: var(--blue-light);
+            }
+        }
+        & span:nth-child(2){
+            opacity: 1;
+            & strong{
+                color: var(--blue-light);
+            }
+        }
+         & span:nth-child(3){
+            opacity: 1;
+            & strong{
+                color: var(--blue-light);
+            }
+        }
+
+        & img[src*="spellbook"]{
+            opacity: 1;
+            transform: scale(1);
+        }   
+
+        & img[src*="ouija"]{
+            opacity: 1;
+            transform: scale(1);
+        }
+        & img[src*="crystal"]{
+            opacity: 1;
+            transform: scale(1);
+        }
+    }
+
+    & img[src*="spellbook"]:hover{
+        animation: imgRotate .7s 0s forwards;
+    }   
+
+    & img[src*="ouija"]:hover{
+        animation: imgRotate .7s 0s forwards;
+    }
+    & img[src*="crystal"]:hover{
+        animation: imgRotate .7s 0s forwards;
+    }
+}
+
+@keyframes imgRotate {
+
+    100%{
+        rotate: 10deg;
+        scale: 1.1;
+    }
+}
