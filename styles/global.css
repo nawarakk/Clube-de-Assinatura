@@ -37,8 +37,16 @@
     --tag: 700 0.625rem/160% var(--font-family);
 }
 body{
+    background: var(--shape-background);
     h1{
         font: var(--title-lg);
         color: var(--text-title);
+    }
+    a{
+        all: unset;
+    }
+
+    .flex{
+        display: flex;
     }
 }

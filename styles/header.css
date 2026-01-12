@@ -1,0 +1,32 @@
+header{
+    margin-top: 3.5rem;
+    justify-content: space-around;
+    margin-inline: auto;
+
+    & .logo{
+        width: 14.375rem;
+        height: 3.625rem;
+        background: url(../assets/logo-horizontal.svg);
+        background-repeat: no-repeat;
+    }
+
+    & .button-1{
+        width: 5.5625rem;
+        height: 2.5rem;
+        border-radius: .75rem;
+        background: var(--pink-dark);
+        font: var(--button);
+        color: var(--text-title);
+        align-items: center;
+        justify-content: center;
+    }
+
+    @media (width <= 49rem ) {
+            & a.logo{
+                width: 4.5rem;
+                height: 3rem;
+                background: url(../assets/logo-symbol.svg);
+                background-position: center;
+            }
+        }
+}
