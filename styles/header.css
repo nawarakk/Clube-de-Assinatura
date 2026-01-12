@@ -1,5 +1,5 @@
 header{
-    margin-top: 3.5rem;
+    padding-top: 3.5rem;
     justify-content: space-around;
     margin-inline: auto;
 
@@ -33,7 +33,7 @@ header{
             border-radius: inherit;
             z-index: -1;
             clip-path: circle(0%);
-            transition: clip-path .6s ease-in-out;
+            transition: clip-path .5s ease-in-out;
         }
 
         &:hover::before {
