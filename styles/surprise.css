@@ -1,6 +1,6 @@
 #surprise{
     display: grid;
-    margin-top: 6rem;
+    margin-block: 6rem 9.43rem;
     margin-inline: auto;
     
     & > div{
