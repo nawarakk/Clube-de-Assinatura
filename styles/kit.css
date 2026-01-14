@@ -115,7 +115,7 @@
 
     & .content:hover{
             & .span-1{
-                transform: translateX(-18rem) translateY(-9.5rem);
+                transform: translateX(-18rem) translateY(-8.5rem);
             }
 
             & .span-2{
@@ -139,7 +139,7 @@
             }
 
             & img[src*="pin"]{
-            transform: translateX(-8.2rem) translateY(2rem);
+                transform: translateX(-8.2rem) translateY(2rem);
                 rotate: -8deg;
             }
 
