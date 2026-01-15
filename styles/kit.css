@@ -4,6 +4,7 @@
     margin-inline: auto;
     text-align: center;
     margin-top: 14.6875rem;
+    margin-bottom: 19.5625rem;
     & div.title{
         padding-bottom: 8.375rem;
     }
@@ -30,6 +31,7 @@
         position: relative;
         width: 100%;
         max-width: 90rem ;
+        margin-bottom: 36.5rem;
         margin-inline: auto;
         & img{
             object-fit: cover;
@@ -39,7 +41,9 @@
         & img[src*="book"]{
            width: 29.1875rem;
            height: auto;
+           margin-inline: auto;
            z-index: 1; 
+           right: .5rem;
         }
 
         & img[src*="pin"] {
@@ -56,7 +60,7 @@
             max-width: 10.75rem;
             z-index: 0;
             top: 1rem;
-            right: -1rem;
+            right: 0rem;
             transition: transform .5s ease, rotate .5s ease;
         }
 
@@ -65,7 +69,7 @@
             max-width: 10.75rem;
             z-index: -1;
             top: 1rem;
-            right: -1rem;
+            right: 0rem;
             transition: transform .5s ease, rotate .5s ease;
         }
 
@@ -84,7 +88,7 @@
 
         & img[src*="arrow-3"] {
             bottom: -36rem;
-            right: -0rem;
+            right: 1rem;
             transition: transform .5s ease;
         }
         
@@ -108,7 +112,7 @@
 
         & .span-3{
             bottom: -36rem;
-            right: -0rem;
+            right: 1.2rem;
             transition: transform .5s ease;
         }
     }
@@ -119,7 +123,7 @@
             }
 
             & .span-2{
-                transform: translateX(-14rem) translateY(1rem);
+                transform: translateX(-15rem) translateY(1rem);
             }
 
             & .span-3{
@@ -127,11 +131,11 @@
             }
 
             & img[src*="arrow-1"] {
-                transform: translateX(-11.8rem) translateY(-8.1rem);
+                transform: translateX(-12.8rem) translateY(-8.1rem);
             }
 
             & img[src*="arrow-2"] {
-                transform: translateX(-13rem) translateY(3rem)
+                transform: translateX(-14rem) translateY(3rem)
             }
 
             & img[src*="arrow-3"] {
@@ -139,7 +143,7 @@
             }
 
             & img[src*="pin"]{
-                transform: translateX(-8.2rem) translateY(2rem);
+                transform: translateX(-9.3rem) translateY(2rem);
                 rotate: -8deg;
             }
 
