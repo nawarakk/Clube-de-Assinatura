@@ -33,7 +33,7 @@
     --body-sm: 400 0.875rem/140% var(--font-family);
     --body-xs: 400 0.75rem/140% var(--font-family);
     --button: 700 0.875rem/160% var(--font-family);
-    --link: 600 0.875rem/160% var(--font-family);
+    --link: 400 0.875rem/160% var(--font-family);
     --tag: 700 0.625rem/160% var(--font-family);
 }
 body{
@@ -55,6 +55,10 @@ body{
 
     .grid{
         display: grid;
+    }
+
+    & .gap-1{
+        gap: 1.5rem;
     }
 
     .padding-5{
