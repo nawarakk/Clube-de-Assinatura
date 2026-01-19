@@ -6,6 +6,7 @@
     & > div{
         justify-items: center;
         text-align: center;
+        position: relative;
     }
 
     & div.flex{
@@ -114,5 +115,89 @@
     100%{
         rotate: 10deg;
         scale: 1.1;
+    }
+}
+
+@media (width <= 49rem ) {
+    #surprise{
+        padding-inline: 1.25rem;
+
+        & span {
+            opacity: 1;
+            & strong{
+                font-weight: normal;
+            }
+        }
+
+        & img{
+            position: absolute;
+            transform: none;
+            width: 3rem;
+        }
+
+        & img[src*="spellbook"] {
+            animation: none;
+            transition: none;
+            opacity: 1;
+            left: 14rem;
+            bottom: 5.5rem;
+        }
+
+        & img[src*="ouija"]{
+            animation: none;
+            transition: none;
+            opacity: 1;
+            top: 4.7rem;
+            rotate: -120deg;
+        }
+        
+        & img[src*="crystal"]{
+            animation: none;
+            transition: none;
+            opacity: 1;
+            left: 17rem;
+            top: 5rem;
+            rotate: 30deg
+        }
+
+        & :hover{
+            & span:nth-child(1){
+                & strong{
+                    color: var(--text-body);
+                }
+            }
+            & span:nth-child(2){
+                & strong{
+                    color: var(--text-body);
+                }
+            }
+            & span:nth-child(3){
+                & strong{
+                    color: var(--text-body);
+                }
+            }
+
+            & img[src*="spellbook"]{
+                transform: none;
+            }   
+
+            & img[src*="ouija"]{
+                transform: none;
+            }
+            & img[src*="crystal"]{
+                transform: none;
+            }
+        }
+
+        & img[src*="spellbook"]:hover{
+            animation: none;
+        }   
+
+        & img[src*="ouija"]:hover{
+            animation: none;
+        }
+        & img[src*="crystal"]:hover{
+            animation: none;
+        }
     }
 }

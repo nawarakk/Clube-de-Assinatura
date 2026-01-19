@@ -262,3 +262,14 @@
     }
 }
 
+@media (width <= 49rem ) {
+    #subscription{
+        & .tittle{
+            margin-block: 6.5rem 0;
+        }
+        & .cards{
+            margin-block: 3rem;
+        }
+    }
+}
+

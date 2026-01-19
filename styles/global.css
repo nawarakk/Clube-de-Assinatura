@@ -35,6 +35,7 @@
     --button: 700 0.875rem/160% var(--font-family);
     --link: 400 0.875rem/160% var(--font-family);
     --tag: 700 0.625rem/160% var(--font-family);
+
 }
 body{
     background: var(--shape-background);
@@ -75,5 +76,24 @@ body{
 
     .space-between{
         justify-content: space-between;
+    }
+
+    .desktop-only{
+        display: initial;
+    }
+}
+
+@media (width <= 49rem ){
+    :root{
+        --title-lg: 700 1.75rem/160% var(--font-family);
+        --title-sm: 700 1.5rem/160% var(--font-family);
+        --subtitle: 400 1rem/140% var(--font-family);
+        --body-lg: 400 .875rem/140% var(--font-family);
+        --body-md: 300 .625rem/140% var(--font-family);
+    }
+    body{
+        .desktop-only{
+            display: none;
+        }
     }
 }

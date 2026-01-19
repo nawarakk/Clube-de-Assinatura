@@ -4,6 +4,7 @@
     text-align: center;
     gap: 2rem;
     padding-top: 10.25rem;
+    padding-inline: 1.25rem;
 
     & h1{ 
         width: 100%;
@@ -26,7 +27,20 @@
     max-width: 87rem;
     padding-bottom: 26.3rem;
     background: url(../assets/image/book-background.png);
+    background-position: center;
+    background-size: cover;
     animation: fadeIn 2s ease-in;
+}
+
+@media (width <= 49rem ) {
+    #hero{
+        padding-top: 3rem;
+        padding-inline: 1.25rem;
+    }
+    .img-background {
+       padding-bottom: 12.0625rem;
+
+    }
 }
 
 @keyframes fadeIn {
